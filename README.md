@@ -1,5 +1,7 @@
 # Build Your Own Skalken (`skalken-prompt`)
 
+<img src="./images/skalken.png" alt="Skalken – The Leader of the Pull Request" width="480" />
+
 One self-contained specification prompt that describes everything **Skalken** does as a stateful, evidence-based AI pull request reviewer — completely agnostic to your Git forge, cloud provider, database, and AI model vendor.
 
 Companion repository to the NDC AI 2026 talk:
@@ -8,6 +10,7 @@ Companion repository to the NDC AI 2026 talk:
 ## What Is Inside
 
 - **[`PROMPT.md`](./PROMPT.md)** — The complete build specification. Give it directly to your coding agent (Claude Code, Codex, Cursor, GitHub Copilot, etc.) to build a Skalken-style PR reviewer tailored to your own infrastructure.
+- **[`slides.pdf`](./slides.pdf)** — Slides from the NDC AI 2026 talk (*AI Code Review That Remembers: Building Skalken for Real Teams*).
 
 ## The Three Patterns
 
